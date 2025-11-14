@@ -92,7 +92,6 @@
   { service-id: uint, index: uint }
   { subscription-id: uint }
 )
-
 ;; Service provider lookup
 (define-map service-by-provider
   { provider: principal, index: uint }
