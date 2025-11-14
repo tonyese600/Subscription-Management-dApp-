@@ -539,7 +539,6 @@
     (ok amount)
   )
 )
-
 ;; Update service status
 (define-public (update-service-status (service-id uint) (is-active bool))
   (let
