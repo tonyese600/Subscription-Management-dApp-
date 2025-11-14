@@ -343,6 +343,7 @@
     (ok tier-count)
   )
 )
+
 ;; Subscribe to a service
 (define-public (subscribe (service-id uint) (tier-id uint) (auto-renew bool))
   (let
@@ -481,7 +482,6 @@
     (ok true)
   )
 )
-
 ;; Cancel subscription
 (define-public (cancel-subscription (subscription-id uint))
   (let
