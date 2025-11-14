@@ -196,7 +196,6 @@
     none
   )
 )
-
 ;; Get total platform revenue
 (define-read-only (get-total-revenue)
   (var-get total-revenue)
