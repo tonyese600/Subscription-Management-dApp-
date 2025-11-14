@@ -250,7 +250,6 @@
 )
 
 ;; Public functions
-
 ;; Advance time (simulated - in production this would be automated)
 (define-public (advance-time (units uint))
   (begin
@@ -344,7 +343,6 @@
     (ok tier-count)
   )
 )
-
 ;; Subscribe to a service
 (define-public (subscribe (service-id uint) (tier-id uint) (auto-renew bool))
   (let
