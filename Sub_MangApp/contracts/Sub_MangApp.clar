@@ -513,7 +513,6 @@
     (ok true)
   )
 )
-
 ;; Provider withdraws revenue
 (define-public (withdraw-revenue (service-id uint) (amount uint))
   (let
