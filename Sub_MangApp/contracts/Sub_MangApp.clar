@@ -70,7 +70,6 @@
     total-paid: uint
   }
 )
-
 ;; User's active subscription for a service
 (define-map user-service-subscription
   { user: principal, service-id: uint }
